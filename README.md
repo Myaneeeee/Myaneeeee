@@ -1,14 +1,16 @@
 ### Hi, I'm David 👋
 
-DevOps Engineer Intern at CBN and Computer Science student at BINUS University, based in South Tangerang, Indonesia.
+DevOps Engineer Intern at CBN and Computer Science student at BINUS University, based in Greater Jakarta, Indonesia.
 
 I build and run the platform our product teams ship on: how code gets built, scanned and deployed, the clusters it runs on, the servers outside them, and the secrets management.
 
-- **CI/CD:** co-built the GitLab CI/CD component catalog used by 25+ services, and run our GitLab runners on Kubernetes
-- **Security in the pipeline:** SAST, secret, dependency and image scanning, with results tracked in DefectDojo
-- **Kubernetes and GitOps:** build clusters with Kubespray and deploy to them with Argo CD and Kustomize
-- **Servers outside Kubernetes:** Ansible roles for databases, object storage and internal tools, tested with Molecule
-- **Secrets:** per-workload authentication to OpenBao (JWT, Kubernetes, AppRole)
+- **CI/CD:** co-built the GitLab CI/CD component catalog used by 25+ services, so onboarding a new service takes under an hour
+- **Security in the pipeline:** SAST, secret, dependency and image scanning, plus SBOMs, with results tracked in DefectDojo
+- **Kubernetes:** build clusters with Kubespray, and run our GitLab runners on Kubernetes with dedicated nodes per job type
+- **GitOps:** one cluster repo plus per-project manifests on Argo CD and Kustomize, each project isolated with its own namespaces, access rules, limits and secrets
+- **Releases:** designed our canary flow with Argo Rollouts, with weighted traffic through kgateway and step-by-step promotion
+- **Secrets:** replaced a shared admin token with per-workload authentication to OpenBao (JWT, Kubernetes, AppRole), plus TLS certificates delivered by Vault Agent
+- **Servers outside Kubernetes:** Ansible roles for PostgreSQL, Valkey and RustFS, tested with Molecule and running in staging and production
 - **Observability:** working with the team on metrics with Prometheus and Grafana, and designing logs and traces with OpenTelemetry and OpenSearch
 
 That work lives in private company repositories, so I write about it instead: **[davidchristian.dev/blog](https://davidchristian.dev/blog)**
