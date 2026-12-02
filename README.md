@@ -1,19 +1,12 @@
-# 👋 Hi there, I'm David Christian!
+### Hi, I'm David
 
-https://davidchristian.vercel.app/
+DevOps Engineer Intern at CBN and Computer Science student at BINUS University, based in South Tangerang, Indonesia.
 
-🎓 I'm a **Computer Science student** at **BINUS University**  
-👨‍💻 I'm also a **Full-Time Software Laboratory Assistant**  
-🌱 I'm passionate about **building software applications** and always eager to learn more
+I build and run the platform our product teams ship on: how code gets built, scanned and deployed, the clusters it runs on, the servers outside them, and the secrets management.
 
----
-
-## 📫 Let's Connect!
-
-Feel free to reach out or connect with me:  
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?style=flat&logo=linkedin)](https://www.linkedin.com/in/david-christian-933545293/)  
-📧 davidchr71@gmail.com
-
----
-
-Thanks for visiting! 😊
+- **CI/CD:** co-built the GitLab CI/CD component catalog used by 25+ services, and run our GitLab runners on Kubernetes
+- **Security in the pipeline:** SAST, secret, dependency and image scanning, with results tracked in DefectDojo
+- **Kubernetes and GitOps:** build clusters with Kubespray and deploy to them with Argo CD and Kustomize
+- **Servers outside Kubernetes:** Ansible roles for databases, object storage and internal tools, tested with Molecule
+- **Secrets:** per-workload authentication to OpenBao (JWT, Kubernetes, AppRole)
+- **Observability:** working with the team on metrics with Prometheus and Grafana, and designing logs and traces with OpenTelemetry and OpenSearch
