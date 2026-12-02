@@ -15,8 +15,6 @@ I build and run the platform our product teams ship on: how code gets built, sca
 
 That work lives in private company repositories, so I write about it instead: **[davidchristian.dev/blog](https://davidchristian.dev/blog)**
 
-The repositories here are university, research and hackathon projects.
-
 ![GitLab CI](https://img.shields.io/badge/GitLab_CI-FC6D26?style=flat&logo=gitlab&logoColor=white)
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat&logo=kubernetes&logoColor=white)
 ![Argo CD](https://img.shields.io/badge/Argo_CD-EF7B4D?style=flat&logo=argo&logoColor=white)
